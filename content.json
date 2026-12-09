@@ -1,0 +1,599 @@
+{
+  "version": 1,
+  "minSupportedVersion": "1.0.0",
+  "hijriOffset": {
+    "krd": 0,
+    "irq": 0,
+    "uae": 0
+  },
+  "cities": [
+    {
+      "id": "erbil",
+      "names": {
+        "ckb": "هەولێر",
+        "kmr": "هەولێر",
+        "ar": "أربيل",
+        "en": "Erbil"
+      },
+      "country": "krd",
+      "lat": 36.1911,
+      "lng": 44.0092,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "sulaymaniyah",
+      "names": {
+        "ckb": "سلێمانی",
+        "kmr": "سلێمانی",
+        "ar": "السليمانية",
+        "en": "Sulaymaniyah"
+      },
+      "country": "krd",
+      "lat": 35.5613,
+      "lng": 45.4375,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "duhok",
+      "names": {
+        "ckb": "دهۆک",
+        "kmr": "دهۆک",
+        "ar": "دهوك",
+        "en": "Duhok"
+      },
+      "country": "krd",
+      "lat": 36.8669,
+      "lng": 42.9503,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "halabja",
+      "names": {
+        "ckb": "هەڵەبجە",
+        "kmr": "هەلەبجە",
+        "ar": "حلبجة",
+        "en": "Halabja"
+      },
+      "country": "krd",
+      "lat": 35.1778,
+      "lng": 45.9861,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "zakho",
+      "names": {
+        "ckb": "زاخۆ",
+        "kmr": "زاخۆ",
+        "ar": "زاخو",
+        "en": "Zakho"
+      },
+      "country": "krd",
+      "lat": 37.1436,
+      "lng": 42.6819,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "baghdad",
+      "names": {
+        "ckb": "بەغدا",
+        "kmr": "بەغدا",
+        "ar": "بغداد",
+        "en": "Baghdad"
+      },
+      "country": "irq",
+      "lat": 33.3152,
+      "lng": 44.3661,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "basra",
+      "names": {
+        "ckb": "بەسرە",
+        "kmr": "بەسرە",
+        "ar": "البصرة",
+        "en": "Basra"
+      },
+      "country": "irq",
+      "lat": 30.5085,
+      "lng": 47.7804,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "kirkuk",
+      "names": {
+        "ckb": "کەرکووک",
+        "kmr": "کەرکووک",
+        "ar": "كركوك",
+        "en": "Kirkuk"
+      },
+      "country": "irq",
+      "lat": 35.4681,
+      "lng": 44.3922,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "mosul",
+      "names": {
+        "ckb": "موسڵ",
+        "kmr": "مووسل",
+        "ar": "الموصل",
+        "en": "Mosul"
+      },
+      "country": "irq",
+      "lat": 36.3489,
+      "lng": 43.1577,
+      "timezone": "Asia/Baghdad",
+      "method": "mwl",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "dubai",
+      "names": {
+        "ckb": "دوبەی",
+        "kmr": "دوبەی",
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "country": "uae",
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "timezone": "Asia/Dubai",
+      "method": "dubai",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "abudhabi",
+      "names": {
+        "ckb": "ئەبووزەبی",
+        "kmr": "ئەبووزەبی",
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "country": "uae",
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "timezone": "Asia/Dubai",
+      "method": "dubai",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 11,
+      "active": true
+    },
+    {
+      "id": "sharjah",
+      "names": {
+        "ckb": "شارجە",
+        "kmr": "شارجە",
+        "ar": "الشارقة",
+        "en": "Sharjah"
+      },
+      "country": "uae",
+      "lat": 25.3463,
+      "lng": 55.4209,
+      "timezone": "Asia/Dubai",
+      "method": "dubai",
+      "madhab": "shafi",
+      "adjustments": { "fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0 },
+      "order": 12,
+      "active": true
+    }
+  ],
+  "dhikr": [
+    {
+      "id": "subhanallah_wabihamdihi",
+      "textAr": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "translations": {
+        "ckb": "پاکی و ستایش بۆ خوای گەورە",
+        "kmr": "پاکی و پەسن بۆ خودێ مەزن",
+        "en": "Glory be to Allah and praise Him"
+      },
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "subhanallah",
+      "textAr": "سُبْحَانَ اللهِ",
+      "translations": {
+        "ckb": "پاکی بۆ خوا",
+        "kmr": "پاکی بۆ خودێ",
+        "en": "Glory be to Allah"
+      },
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "alhamdulillah",
+      "textAr": "الْحَمْدُ لِلَّهِ",
+      "translations": {
+        "ckb": "ستایش بۆ خوا",
+        "kmr": "پەسن و سوپاسی بۆ خودێ",
+        "en": "All praise is due to Allah"
+      },
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "allahuakbar",
+      "textAr": "اللهُ أَكْبَرُ",
+      "translations": {
+        "ckb": "خوا گەورەترینە",
+        "kmr": "خودێ ژ هەمیان مەزنترە",
+        "en": "Allah is the Greatest"
+      },
+      "active": true,
+      "order": 4
+    },
+    {
+      "id": "lailahaillallah",
+      "textAr": "لَا إِلَهَ إِلَّا اللهُ",
+      "translations": {
+        "ckb": "هیچ پەرستراوێک بە هەق نییە جگە لە خوا",
+        "kmr": "چو خوداوەند نینن ب هەق ژبلی خودێ",
+        "en": "There is no deity worthy of worship except Allah"
+      },
+      "active": true,
+      "order": 5
+    },
+    {
+      "id": "astaghfirullah",
+      "textAr": "أَسْتَغْفِرُ اللهَ",
+      "translations": {
+        "ckb": "داوای لێخۆشبوون لە خوا دەکەم",
+        "kmr": "داخوازا لێبۆرینێ ژ خودێ دکەم",
+        "en": "I seek forgiveness from Allah"
+      },
+      "active": true,
+      "order": 6
+    },
+    {
+      "id": "hawqala",
+      "textAr": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+      "translations": {
+        "ckb": "هیچ هێز و توانایەک نییە مەگەر بە خوا",
+        "kmr": "چو هێز و شیان نینن مەگەر ب خودێ",
+        "en": "There is no power nor strength except through Allah"
+      },
+      "active": true,
+      "order": 7
+    },
+    {
+      "id": "salawat",
+      "textAr": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+      "translations": {
+        "ckb": "خودایە سڵاوات بنێرە لەسەر پێغەمبەر محەممەد",
+        "kmr": "خودایۆ سەلاواتان ل سەر پێغەمبەر موحەممەد بنێرە",
+        "en": "O Allah, send blessings upon Muhammad"
+      },
+      "active": true,
+      "order": 8
+    }
+  ],
+  "azkar": [
+    {
+      "id": "am_kursi",
+      "period": "am",
+      "order": 1,
+      "textAr": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "ئایەتی کورسی — پاراستن لە هەموو شەڕێک تا ئێوارە",
+        "kmr": "ئایەتا کورسی — پاراستن ژ هەمی خرابیان هەتا ئێڤاری",
+        "en": "Ayat al-Kursi — protection until evening"
+      },
+      "source": "سورة البقرة ٢٥٥"
+    },
+    {
+      "id": "am_ikhlas",
+      "period": "am",
+      "order": 2,
+      "textAr": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی ئیخلاس — سێ جار بەیانیان و ئێواران",
+        "kmr": "سوورەتا ئیخلاس — سێ جاران سپێدە و ئێڤاریان",
+        "en": "Surah Al-Ikhlas — recite three times"
+      },
+      "source": "سورة الإخلاص"
+    },
+    {
+      "id": "am_falaq",
+      "period": "am",
+      "order": 3,
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی فەلەق — سێ جار",
+        "kmr": "سوورەتا فەلەق — سێ جاران",
+        "en": "Surah Al-Falaq — recite three times"
+      },
+      "source": "سورة الفلق"
+    },
+    {
+      "id": "am_nas",
+      "period": "am",
+      "order": 4,
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی ناس — سێ جار",
+        "kmr": "سوورەتا ناس — سێ جاران",
+        "en": "Surah An-Nas — recite three times"
+      },
+      "source": "سورة الناس"
+    },
+    {
+      "id": "am_asbahna",
+      "period": "am",
+      "order": 5,
+      "textAr": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "بەیانیمان کردەوە و هەموو موڵک بۆ خوایە، ستایش بۆ خوا، هیچ پەرستراوێک نییە جگە لە خوا بە تەنیا",
+        "kmr": "مە سپێدە کر و هەمی مولک بۆ خودێ یە، پەسن بۆ خودێ، چو خوداوەند نینن ژبلی خودێ ب تنێ",
+        "en": "We have reached the morning and at this very time unto Allah belongs all sovereignty."
+      },
+      "source": "صحيح مسلم"
+    },
+    {
+      "id": "am_sayyid_istighfar",
+      "period": "am",
+      "order": 6,
+      "textAr": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "سەیدی ئیستیغفار — داوای لێخۆشبوون لە پەروەردگار",
+        "kmr": "سەیدێ ئیستیغفارێ — داخوازا لێبۆرینێ ژ خودێ",
+        "en": "Master supplication for seeking forgiveness"
+      },
+      "source": "صحيح البخاري"
+    },
+    {
+      "id": "am_subhanallah_100",
+      "period": "am",
+      "order": 7,
+      "textAr": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "repeat": 100,
+      "translations": {
+        "ckb": "پاکی و ستایش بۆ خوای گەورە",
+        "kmr": "پاکی و پەسن بۆ خودێ مەزن",
+        "en": "Glory be to Allah and praise Him"
+      },
+      "source": "صحيح مسلم"
+    },
+    {
+      "id": "pm_kursi",
+      "period": "pm",
+      "order": 1,
+      "textAr": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "ئایەتی کورسی — پاراستن لە هەموو شەڕێک تا بەیانی",
+        "kmr": "ئایەتا کورسی — پاراستن ژ هەمی خرابیان هەتا سپێدێ",
+        "en": "Ayat al-Kursi — protection until morning"
+      },
+      "source": "سورة البقرة ٢٥٥"
+    },
+    {
+      "id": "pm_ikhlas",
+      "period": "pm",
+      "order": 2,
+      "textAr": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی ئیخلاس — سێ جار",
+        "kmr": "سوورەتا ئیخلاس — سێ جاران",
+        "en": "Surah Al-Ikhlas — recite three times"
+      },
+      "source": "سورة الإخلاص"
+    },
+    {
+      "id": "pm_falaq",
+      "period": "pm",
+      "order": 3,
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی فەلەق — سێ جار",
+        "kmr": "سوورەتا فەلەق — سێ جاران",
+        "en": "Surah Al-Falaq — recite three times"
+      },
+      "source": "سورة الفلق"
+    },
+    {
+      "id": "pm_nas",
+      "period": "pm",
+      "order": 4,
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "repeat": 3,
+      "translations": {
+        "ckb": "سوورەتی ناس — سێ جار",
+        "kmr": "سوورەتا ناس — سێ جاران",
+        "en": "Surah An-Nas — recite three times"
+      },
+      "source": "سورة الناس"
+    },
+    {
+      "id": "pm_amsayna",
+      "period": "pm",
+      "order": 5,
+      "textAr": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "ئێوارەمان کردەوە و هەموو موڵک بۆ خوایە، ستایش بۆ خوا",
+        "kmr": "مە ئێڤار کر و هەمی مولک بۆ خودێ یە، پەسن بۆ خودێ",
+        "en": "We have reached the evening and at this very time unto Allah belongs all sovereignty."
+      },
+      "source": "صحيح مسلم"
+    },
+    {
+      "id": "pm_sayyid_istighfar",
+      "period": "pm",
+      "order": 6,
+      "textAr": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "repeat": 1,
+      "translations": {
+        "ckb": "سەیدی ئیستیغفار — داوای لێخۆشبوون لە پەروەردگار",
+        "kmr": "سەیدێ ئیستیغفارێ — داخوازا لێبۆرینێ ژ خودێ",
+        "en": "Master supplication for seeking forgiveness"
+      },
+      "source": "صحيح البخاري"
+    },
+    {
+      "id": "pm_subhanallah_100",
+      "period": "pm",
+      "order": 7,
+      "textAr": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "repeat": 100,
+      "translations": {
+        "ckb": "پاکی و ستایش بۆ خوای گەورە",
+        "kmr": "پاکی و پەسن بۆ خودێ مەزن",
+        "en": "Glory be to Allah and praise Him"
+      },
+      "source": "صحيح مسلم"
+    }
+  ],
+  "events": [
+    {
+      "id": "islamic_new_year",
+      "hijriMonth": 1,
+      "hijriDay": 1,
+      "names": {
+        "ckb": "سەری ساڵی کۆچی",
+        "kmr": "سەرێ سالا کۆچی",
+        "ar": "رأس السنة الهجرية",
+        "en": "Islamic New Year"
+      },
+      "notify": true
+    },
+    {
+      "id": "ashura",
+      "hijriMonth": 1,
+      "hijriDay": 10,
+      "names": {
+        "ckb": "ڕۆژی عاشوورا",
+        "kmr": "ڕۆژا عاشوورایێ",
+        "ar": "يوم عاشوراء",
+        "en": "Day of Ashura"
+      },
+      "notify": false
+    },
+    {
+      "id": "rajab_start",
+      "hijriMonth": 7,
+      "hijriDay": 1,
+      "names": {
+        "ckb": "سەرەتای مانگی ڕەجەب",
+        "kmr": "دەستپێکا هەیڤا ڕەجەبێ",
+        "ar": "غرة شهر رجب",
+        "en": "Start of Rajab"
+      },
+      "notify": false
+    },
+    {
+      "id": "isra_miraj",
+      "hijriMonth": 7,
+      "hijriDay": 27,
+      "names": {
+        "ckb": "شەوی ئیسرا و میعراج",
+        "kmr": "شەڤا ئیسرا و میعراجێ",
+        "ar": "ليلة الإسراء والمعراج",
+        "en": "Isra and Mi'raj"
+      },
+      "notify": false
+    },
+    {
+      "id": "ramadan_start",
+      "hijriMonth": 9,
+      "hijriDay": 1,
+      "names": {
+        "ckb": "سەرەتای ڕەمەزان",
+        "kmr": "دەستپێکا ڕەمەزانێ",
+        "ar": "بداية شهر رمضان",
+        "en": "Start of Ramadan"
+      },
+      "notify": true
+    },
+    {
+      "id": "eid_fitr",
+      "hijriMonth": 10,
+      "hijriDay": 1,
+      "names": {
+        "ckb": "جەژنی ڕەمەزان",
+        "kmr": "جەژنا ڕەمەزانێ",
+        "ar": "عيد الفطر المبارك",
+        "en": "Eid al-Fitr"
+      },
+      "notify": true
+    },
+    {
+      "id": "arafah",
+      "hijriMonth": 12,
+      "hijriDay": 9,
+      "names": {
+        "ckb": "ڕۆژی عەرەفە",
+        "kmr": "ڕۆژا عەرەفێ",
+        "ar": "يوم عرفة",
+        "en": "Day of Arafah"
+      },
+      "notify": true
+    },
+    {
+      "id": "eid_adha",
+      "hijriMonth": 12,
+      "hijriDay": 10,
+      "names": {
+        "ckb": "جەژنی قوربان",
+        "kmr": "جەژنا قوربانێ",
+        "ar": "عيد الأضحى المبارك",
+        "en": "Eid al-Adha"
+      },
+      "notify": true
+    }
+  ]
+}
