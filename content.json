@@ -1,7 +1,7 @@
 {
-    "version":  8,
+    "version":  9,
     "latestVersion":  "1.1.7",
-    "minSupportedVersion":  "1.1.8",
+    "minSupportedVersion":  "1.1.7",
     "storeUrl":  "https://apps.apple.com/app/id6845243522",
     "hijriOffset":  {
                         "krd":  0,
